@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fox, the Pig and the Morning Light: coloring page</title>
+<style>
+:root { color-scheme: light; --sky: #5B7A90; --night: #1E2833; --cream: #F6F0E2; --leaf: #4F6B50; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--night); font: 1.15rem/1.6 system-ui, sans-serif; }
+main { max-width: 56rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; text-wrap: balance; }
+a { color: #2F5571; }
+img { display: block; width: 100%; height: auto; background: #fff; border-radius: .75rem; }
+.button { display: inline-block; margin: 1rem .75rem 0 0; padding: .7rem 1.4rem; border-radius: 2rem;
+  background: var(--leaf); color: #fff; text-decoration: none; font-weight: 600; }
+.quiet { background: var(--sky); }
+ul.pages { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.pages a { text-decoration: none; font-weight: 600; }
+.pages img { margin-bottom: .5rem; }
+a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>The Fox, the Pig and the Morning Light</h1>
+<p>Print this page, and color it with crayons or markers. Any colors are good colors.</p>
+<img src="coloring.png" width="1536" height="1187" alt="Black and white coloring page: The Fox, the Pig and the Morning Light">
+<a class="button" href="coloring.pdf">Print the page (PDF)</a>
+<p><a href="/">More coloring pages</a></p>
+<script>
+for (const item of document.querySelectorAll("[data-from]"))
+  item.hidden = new Date(item.dataset.from) > new Date();
+</script>
+</main>
+</body>
+</html>
